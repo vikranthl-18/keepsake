@@ -1,0 +1,7 @@
+# Freebuff workspace metadata (project id, preview logs)
+.freebuff/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
